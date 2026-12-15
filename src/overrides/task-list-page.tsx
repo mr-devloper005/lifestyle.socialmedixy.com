@@ -221,11 +221,6 @@ export async function TaskListPageOverride({
                 <li key={post.id}>
                   <Link href={`/updates/${post.slug}`} className="group block">
                     <p className="text-sm font-semibold leading-snug text-[#3a0a1a] group-hover:text-[#921A40]">{post.title}</p>
-                    <p className="mt-1 text-[11px] text-muted-foreground">
-                      {post.publishedAt
-                        ? new Date(post.publishedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
-                        : ''}
-                    </p>
                   </Link>
                 </li>
               ))}
